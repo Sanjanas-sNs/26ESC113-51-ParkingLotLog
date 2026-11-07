@@ -24,9 +24,9 @@ int main() {
         scanf("%d", &choice);
 
         switch(choice) {
-            case 1:
+            /*case 1:
                 addVehicle(vehicle_nos, entry_hours, &count);
-                break;
+                break;*/
             case 2:
                 exitVehicle(vehicle_nos, entry_hours, &count);
                 break;
